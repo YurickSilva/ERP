@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tipografia Titillium Web definida como padrão do Tailwind (sans) */
+  --font-sans: "Titillium Web", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  /* Substituindo Indigo (Cor Principal) pelos Tons Laranjas/Amarelos */
+  --color-indigo-400: #FFA400; /* L3 */
+  --color-indigo-500: #FF7500; /* L2 */
+  --color-indigo-600: #FE5000; /* L1 */
+  --color-indigo-700: #E04600; /* Darker L1 for hover */
+
+  /* Substituindo Slate (Sidebar/Backgrounds escuros) pelo C1 (Preto) */
+  --color-slate-700: #443E3A;
+  --color-slate-800: #2D2926; /* C1 */
+  --color-slate-900: #1B1817;
+
+  /* Substituindo Gray (Textos e fundos) pelo C1 (Preto) e C2 (Cinza) */
+  --color-gray-400: #C1C6C8; /* C2 */
+  --color-gray-500: #A2A8AA; 
+  --color-gray-800: #2D2926; /* C1 */
+  --color-gray-900: #1B1817;
+}

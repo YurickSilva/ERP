@@ -1,0 +1,35 @@
+# --- Python / Backend ---
+# Ambiente Virtual (Venv)
+venv/
+.venv/
+env/
+ENV/
+pyenv/
+Utils/
+
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Banco de Dados
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Node / Frontend ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- Tauri / Builds ---
+frontend/src-tauri/target/
+frontend/dist/
+frontend/dist-ssr/
+
+# --- Configurações e Logs ---
+.env
+.env.*
+*.log
+.DS_Store
